@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Web design portfolio: three concept demo websites (landing pages) built with HTML, CSS and a little JavaScript. Demos only — not client work.">
+  <title>Web Portfolio — Landing page &amp; small business website demos</title>
+  <style>
+    :root { --bg:#f6f4ef; --ink:#15171c; --muted:#5d6270; --line:#e1ddd2; --white:#fffdf9; --accent:#2546e0; }
+    *,*::before,*::after { box-sizing:border-box; }
+    body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased; }
+    .skip { position:absolute; left:1rem; top:-4rem; background:var(--ink); color:#fff; padding:.5rem 1rem; }
+    .skip:focus { top:1rem; }
+    .wrap { width:min(100% - 2.5rem, 62rem); margin-inline:auto; }
+    .banner { background:var(--ink); color:#ece8e0; text-align:center; font-size:.8rem; padding:.5rem 1rem; }
+    header.hero { padding: clamp(3rem,8vw,5.5rem) 0 2.5rem; }
+    .eyebrow { font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); font-weight:650; margin:0 0 .8rem; }
+    h1 { font-size:clamp(2.2rem,6vw,4rem); line-height:1.05; letter-spacing:-.03em; margin:0 0 .5em; max-width:18ch; }
+    .lede { font-size:1.12rem; color:var(--muted); max-width:38rem; margin:0; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.1rem; padding-bottom:3rem; }
+    .card { display:flex; flex-direction:column; text-decoration:none; color:inherit; background:var(--white); border:1px solid var(--line); border-radius:1.1rem; overflow:hidden; transition:transform .15s ease, box-shadow .15s ease; }
+    .card:hover, .card:focus-visible { transform:translateY(-3px); box-shadow:0 18px 40px rgba(21,23,28,.12); }
+    .card:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+    .thumb { height:11rem; padding:1.1rem; display:flex; flex-direction:column; justify-content:flex-end; gap:.35rem; }
+    .thumb b { font-size:1.55rem; line-height:1.1; letter-spacing:-.02em; }
+    .thumb span { font-size:.85rem; opacity:.85; }
+    .t1 { background:linear-gradient(160deg,#c5d4c8,#7fa08f 45%,#2f5d50); color:#fffcf8; }
+    .t2 { background:linear-gradient(160deg,#2546e0,#12141a 90%); color:#fffcf8; }
+    .t3 { background:linear-gradient(170deg,#c24b1c,#2a1a14 85%); color:#fffaf2; }
+    .body { padding:1.15rem 1.2rem 1.3rem; display:flex; flex-direction:column; gap:.55rem; flex:1; }
+    .tag { align-self:flex-start; font-size:.72rem; font-weight:650; letter-spacing:.06em; text-transform:uppercase; padding:.18rem .55rem; border-radius:999px; background:#ece7da; color:#5a4a2a; }
+    .body h2 { margin:0; font-size:1.15rem; }
+    .body p { margin:0; color:var(--muted); font-size:.95rem; }
+    .open { margin-top:auto; padding-top:.5rem; font-weight:650; color:var(--accent); }
+    .about { border-top:1px solid var(--line); padding:2.2rem 0 3rem; color:var(--muted); font-size:.95rem; }
+    .about h2 { color:var(--ink); font-size:1.15rem; margin:0 0 .5rem; }
+    .about ul { padding-left:1.1rem; margin:.6rem 0 0; }
+    @media (max-width: 820px) { .grid { grid-template-columns:1fr; } .thumb { height:9rem; } }
+    @media (prefers-reduced-motion: reduce) { .card { transition:none; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#demos">Skip to the demos</a>
+  <div class="banner" role="note">All three sites below are concept demos with fictional businesses — not real client projects.</div>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Portfolio · Landing pages &amp; small business websites</p>
+      <h1>Three concept sites, built from scratch.</h1>
+      <p class="lede">Custom HTML, CSS and a little JavaScript. Responsive, accessible and fast, with no page builders and no external scripts. Each demo is a made-up business, designed to show the kind of work I do.</p>
+    </div>
+  </header>
+  <main id="demos">
+    <div class="wrap grid">
+      <a class="card" href="lumen-dental/">
+        <div class="thumb t1"><b>Lumen Dental</b><span>Calm, modern dental studio</span></div>
+        <div class="body">
+          <span class="tag">Concept demo</span>
+          <h2>Service business</h2>
+          <p>A landing page for a fictional dental studio: services, first-visit explainer, team, FAQ and a booking request form.</p>
+          <span class="open">Open the demo →</span>
+        </div>
+      </a>
+      <a class="card" href="tact/">
+        <div class="thumb t2"><b>Tact</b><span>Invoice follow-ups, politely</span></div>
+        <div class="body">
+          <span class="tag">Concept demo</span>
+          <h2>SaaS product launch</h2>
+          <p>A product landing page for a fictional app: hero with a product preview, features, pricing and a waitlist.</p>
+          <span class="open">Open the demo →</span>
+        </div>
+      </a>
+      <a class="card" href="oak-and-ember/">
+        <div class="thumb t3"><b>Oak &amp; Ember</b><span>Café &amp; evening kitchen</span></div>
+        <div class="body">
+          <span class="tag">Concept demo</span>
+          <h2>Restaurant / café</h2>
+          <p>A site for a fictional café: typographic menu, hours, story and a reservation request form.</p>
+          <span class="open">Open the demo →</span>
+        </div>
+      </a>
+    </div>
+    <div class="about">
+      <div class="wrap">
+        <h2>About these demos</h2>
+        <p>The businesses, people, reviews, prices and addresses are invented. Forms do nothing: they show a confirmation message and send no data anywhere.</p>
+        <ul>
+          <li>Static files, no frameworks, no trackers, no external requests.</li>
+          <li>Fonts are open-source (SIL Open Font License), embedded in each site.</li>
+          <li>Keyboard-friendly, with visible focus, skip links and reduced-motion support.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
