@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Oak & Ember is a concept demo for a portfolio: a café and evening kitchen in Hudson, New York. Not a real restaurant.">
+  <title>Oak &amp; Ember — Café &amp; evening kitchen in Hudson (Portfolio Demo)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="demo-banner" role="note">
+    Portfolio concept — Oak &amp; Ember is a fictional café, not a real restaurant.
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-word">Oak &amp; Ember</span>
+        <span class="logo-sub">Hudson, NY</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#story">Story</a>
+        <a href="#visit">Visit</a>
+        <a class="nav-cta" href="#reserve">Reserve a table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Café by day · Kitchen after six</p>
+        <h1>Fire, flour, <em>and a long table.</em></h1>
+        <p class="lede">A neighborhood room on Warren Street for morning coffee, a slow lunch, and a short evening menu cooked over the ember bed.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#reserve">Reserve a table</a>
+          <a class="btn btn-ghost" href="#menu">Today’s menu</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="glow"></div>
+        <div class="plate plate-one">
+          <p>Wood-fired</p>
+          <strong>Sourdough &amp; cultured butter</strong>
+        </div>
+        <div class="plate plate-two">
+          <p>After six</p>
+          <strong>Trout, brown butter, herbs</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="hours-bar" aria-label="Hours">
+      <div class="wrap hours-grid">
+        <p><strong>Café</strong> Tue–Fri 8–3 · Sat–Sun 8–4</p>
+        <p><strong>Evening kitchen</strong> Thu–Sat 6–10</p>
+        <p><strong>Closed Monday</strong></p>
+        <p><strong>Walk-ins</strong> welcome at the bar until 2 p.m.</p>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">The board</p>
+          <h2>A short menu, cooked once a day.</h2>
+          <p>Prices and dishes below are invented for this portfolio demo. A live site would update weekly.</p>
+        </header>
+
+        <div class="menu-layout">
+          <article>
+            <h3>Morning</h3>
+            <ul class="dishes">
+              <li>
+                <div>
+                  <h4>House sourdough</h4>
+                  <p>Cultured butter, seasonal jam, flaky salt</p>
+                </div>
+                <span>8</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Soft egg &amp; greens</h4>
+                  <p>Farm egg, bitter leaves, chili oil, toasted seeds</p>
+                </div>
+                <span>16</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Ricotta toast</h4>
+                  <p>Honey, black pepper, lemon zest</p>
+                </div>
+                <span>14</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Cardamom bun</h4>
+                  <p>Baked mornings only, until they run out</p>
+                </div>
+                <span>6</span>
+              </li>
+            </ul>
+          </article>
+
+          <article>
+            <h3>Midday</h3>
+            <ul class="dishes">
+              <li>
+                <div>
+                  <h4>Market soup</h4>
+                  <p>Changes with the farm list · cup or bowl</p>
+                </div>
+                <span>9 / 14</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Little gem salad</h4>
+                  <p>Herbs, toasted crumbs, anchovy dressing</p>
+                </div>
+                <span>15</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Roasted squash tartine</h4>
+                  <p>Labneh, pumpkin seed, pickled onion</p>
+                </div>
+                <span>18</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Chicken broth &amp; dumplings</h4>
+                  <p>A winter constant. Herb oil at the table</p>
+                </div>
+                <span>19</span>
+              </li>
+            </ul>
+          </article>
+
+          <article>
+            <h3>After six</h3>
+            <ul class="dishes">
+              <li>
+                <div>
+                  <h4>Ember-cooked trout</h4>
+                  <p>Brown butter, capers, bitter greens, lemon</p>
+                </div>
+                <span>32</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Pork collar</h4>
+                  <p>Mustard greens, roasted apple, pan juices</p>
+                </div>
+                <span>34</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Hand-cut pasta</h4>
+                  <p>Whatever the kitchen rolled that afternoon</p>
+                </div>
+                <span>26</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Olive oil cake</h4>
+                  <p>Citrus, whipped cream, a pinch of salt</p>
+                </div>
+                <span>12</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="drinks">
+          <h3>To drink</h3>
+          <ul>
+            <li><span>Drip or pour-over</span><span>4 / 6</span></li>
+            <li><span>Cortado · cappuccino</span><span>5</span></li>
+            <li><span>House chai</span><span>5</span></li>
+            <li><span>Natural glass, red or white</span><span>14</span></li>
+            <li><span>Cider, Hudson Valley</span><span>9</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="wrap story-grid">
+        <div>
+          <p class="eyebrow">The room</p>
+          <h2>Opened as a bakery window. Grew a fire, then a kitchen.</h2>
+          <p>Oak &amp; Ember is written here as a family-run café in Hudson: bread in the morning, a few pans after dusk, and a long communal table when the weather is kind.</p>
+          <p>The people named below are fictional characters for this concept, not real chefs or owners.</p>
+        </div>
+        <ul class="people">
+          <li>
+            <div class="avatar" aria-hidden="true">RS</div>
+            <div>
+              <h3>Rosa Santos</h3>
+              <p>Bread and pastry. Up before dawn, responsible for the buns disappearing by eleven.</p>
+            </div>
+          </li>
+          <li>
+            <div class="avatar avatar-alt" aria-hidden="true">NB</div>
+            <div>
+              <h3>Noah Bisset</h3>
+              <p>Evening cook. Keeps the menu short on purpose, and the fire a little longer than it needs.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="wrap visit-grid">
+        <div>
+          <p class="eyebrow">Find us</p>
+          <h2>328 Warren Street, Hudson, NY</h2>
+          <p>A fictional address for this demo. In a live site, this block would include a map and real directions.</p>
+          <dl>
+            <div>
+              <dt>Reservations</dt>
+              <dd>Evening kitchen, Thursday to Saturday. Café seating is first come, first served.</dd>
+            </div>
+            <div>
+              <dt>Parties</dt>
+              <dd>The long table seats up to ten. Request it in the form — this demo will not actually book it.</dd>
+            </div>
+            <div>
+              <dt>Access</dt>
+              <dd>Step-free entrance from Warren Street. A restroom on the same floor.</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="map-panel" aria-hidden="true">
+          <p class="map-label">Warren Street</p>
+          <div class="map-pin">
+            <span></span>
+            <strong>Oak &amp; Ember</strong>
+            <small>Between 3rd &amp; 4th</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserve" id="reserve">
+      <div class="wrap reserve-grid">
+        <div>
+          <p class="eyebrow">Evening seating</p>
+          <h2>Request a table.</h2>
+          <p>This form does not send a reservation. On a live site, the house would confirm by email the same day.</p>
+        </div>
+        <form class="reserve-form" action="#" method="post">
+          <div class="field">
+            <label for="r-name">Full name</label>
+            <input id="r-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="r-email">Email</label>
+              <input id="r-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="r-phone">Phone</label>
+              <input id="r-phone" name="phone" type="tel" autocomplete="tel">
+            </div>
+          </div>
+          <div class="field-row three">
+            <div class="field">
+              <label for="r-date">Preferred date</label>
+              <input id="r-date" name="date" type="date">
+            </div>
+            <div class="field">
+              <label for="r-time">Time</label>
+              <select id="r-time" name="time">
+                <option>6:00 p.m.</option>
+                <option>6:30 p.m.</option>
+                <option>7:00 p.m.</option>
+                <option>7:30 p.m.</option>
+                <option>8:00 p.m.</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="r-party">Party size</label>
+              <select id="r-party" name="party">
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5–6</option>
+                <option>7–10 (long table)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="r-notes">Notes (allergies, occasion)</label>
+            <textarea id="r-notes" name="notes" rows="3"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Request a reservation</button>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Oak &amp; Ember</strong> is a concept project built for a freelance portfolio. It is not a real restaurant, and the menu, people, reviews, and address are fictional. Please do not travel to this address expecting a café.</p>
+      <p>© 2026 Oak &amp; Ember (demo).</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

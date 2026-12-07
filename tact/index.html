@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tact is a concept demo for a portfolio: a product landing page for courteous invoice follow-ups. Not a real app.">
+  <title>Tact — Invoice follow-ups that stay professional (Portfolio Demo)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="demo-banner" role="note">
+    Portfolio concept — Tact is a fictional product, not a real application.
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="Tact home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        Tact
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="#product">Product</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#waitlist">Join the waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <p class="eyebrow">For independent consultants &amp; small studios</p>
+        <h1>Get paid on time — without the awkward email.</h1>
+        <p class="lede">Tact schedules polite invoice follow-ups, tracks what’s outstanding, and keeps the tone human. You approve every message before it goes out.</p>
+        <form class="hero-form" action="#" method="post">
+          <label class="sr-only" for="hero-email">Work email</label>
+          <input id="hero-email" name="email" type="email" autocomplete="email" placeholder="you@studio.com" required>
+          <button class="btn btn-primary" type="submit">Request early access</button>
+        </form>
+        <p class="hero-note">No spam. This demo form doesn’t sign you up for anything.</p>
+
+        <div class="product-frame" id="product" aria-label="Product preview">
+          <div class="window">
+            <div class="window-bar">
+              <span class="dots" aria-hidden="true"></span>
+              <p>Tact · Outstanding invoices</p>
+            </div>
+            <div class="window-body">
+              <aside class="sidebar" aria-hidden="true">
+                <p class="side-label">Workspace</p>
+                <p class="side-item is-active">Invoices</p>
+                <p class="side-item">Sequences</p>
+                <p class="side-item">Clients</p>
+                <p class="side-item">Activity</p>
+              </aside>
+              <div class="panel">
+                <div class="panel-head">
+                  <div>
+                    <h2>Outstanding</h2>
+                    <p>3 invoices · $8,640 open</p>
+                  </div>
+                  <span class="chip">Auto-send off</span>
+                </div>
+                <table>
+                  <caption class="sr-only">Sample outstanding invoices</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Client</th>
+                      <th scope="col">Amount</th>
+                      <th scope="col">Status</th>
+                      <th scope="col">Next step</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <strong>Meridian Studio</strong>
+                        <span>INV-1842 · Net 15</span>
+                      </td>
+                      <td>$2,400</td>
+                      <td><span class="tag tag-wait">Due in 2 days</span></td>
+                      <td>Courtesy note drafted</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Northline Legal</strong>
+                        <span>INV-1837 · Net 30</span>
+                      </td>
+                      <td>$4,150</td>
+                      <td><span class="tag tag-due">3 days overdue</span></td>
+                      <td>Waiting for your approval</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Harbor &amp; Co.</strong>
+                        <span>INV-1831 · Net 14</span>
+                      </td>
+                      <td>$2,090</td>
+                      <td><span class="tag tag-ok">Partial · $700 in</span></td>
+                      <td>Balance reminder Friday</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <div class="draft">
+                  <p class="draft-kicker">Draft for Northline Legal</p>
+                  <p class="draft-body">Hi Priya — just a gentle note that invoice 1837 ($4,150) is a few days past the Net 30 date. Happy to resend the PDF or adjust the payment link if that’s easier. Thank you,</p>
+                  <div class="draft-actions">
+                    <button type="button" class="btn btn-primary btn-sm" disabled>Approve &amp; queue</button>
+                    <button type="button" class="btn btn-ghost btn-sm" disabled>Edit tone</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logos" aria-label="How it fits your tools">
+      <div class="wrap">
+        <p>Works with the tools you already use — as a concept, not a real integration.</p>
+        <ul>
+          <li>CSV &amp; PDF import</li>
+          <li>Stripe invoice export</li>
+          <li>Gmail / Google Workspace</li>
+          <li>QuickBooks export</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="features" id="how">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Why Tact</p>
+          <h2>Follow-up is a system, not a confrontation.</h2>
+          <p>Most late invoices are forgotten, not refused. Tact makes the reminder the easy part.</p>
+        </header>
+        <ul class="feature-grid">
+          <li>
+            <h3>You stay in control</h3>
+            <p>Nothing is emailed until you approve it. Pause a sequence when a client replies, or send it yourself.</p>
+          </li>
+          <li>
+            <h3>Tone, not templates only</h3>
+            <p>Start from a polite default, then edit the line that sounds like you. Save your voice for the next invoice.</p>
+          </li>
+          <li>
+            <h3>A calendar, not a spreadsheet</h3>
+            <p>See what’s due this week, what’s waiting on approval, and what’s already been nudged — in one list.</p>
+          </li>
+          <li>
+            <h3>Built for one person or a tiny team</h3>
+            <p>No CRM to implement. Invite a bookkeeper if you want; most people just connect their inbox and go.</p>
+          </li>
+        </ul>
+
+        <ol class="steps">
+          <li>
+            <span>01</span>
+            <h3>Import open invoices</h3>
+            <p>Upload a CSV, drop in PDFs, or paste a list. Tact reads the due date, amount, and client email.</p>
+          </li>
+          <li>
+            <span>02</span>
+            <h3>Pick a sequence</h3>
+            <p>A courtesy note before the due date, a reminder at +3 days, a firmer note at +10. Change any of it.</p>
+          </li>
+          <li>
+            <span>03</span>
+            <h3>Approve and forget it</h3>
+            <p>Tact queues the next message and stops automatically when payment is marked received.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="wrap">
+        <header class="section-head center">
+          <p class="eyebrow">Pricing</p>
+          <h2>Simple plans. Cancel any time.</h2>
+          <p>Fictional prices for this demo. No payment is collected here.</p>
+        </header>
+        <div class="price-grid">
+          <article class="price-card">
+            <h3>Solo</h3>
+            <p class="price"><span>$0</span> / month</p>
+            <p>Up to 5 open invoices. Manual send only. Enough to try the workflow.</p>
+            <a class="btn btn-ghost" href="#waitlist">Start on the waitlist</a>
+          </article>
+          <article class="price-card featured">
+            <p class="badge">Most studios</p>
+            <h3>Studio</h3>
+            <p class="price"><span>$19</span> / month</p>
+            <p>Unlimited invoices, approval queue, saved tones, and inbox connection for one user.</p>
+            <a class="btn btn-primary" href="#waitlist">Request Studio access</a>
+          </article>
+          <article class="price-card">
+            <h3>Firm</h3>
+            <p class="price"><span>$49</span> / month</p>
+            <p>Up to 5 users, shared sequences, and a simple activity log for your bookkeeper.</p>
+            <a class="btn btn-ghost" href="#waitlist">Request Firm access</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="wrap faq-layout">
+        <header class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Good questions.</h2>
+        </header>
+        <div>
+          <details open>
+            <summary>Does Tact actually send email?</summary>
+            <p>In this demo, no — nothing is sent. The product concept is that Tact would send only messages you approve, from an address you connect.</p>
+          </details>
+          <details>
+            <summary>Will this nag my clients?</summary>
+            <p>The default sequence is short and polite, and it stops when an invoice is marked paid. You can turn auto-send off and approve every note by hand.</p>
+          </details>
+          <details>
+            <summary>Do I have to leave my current invoicing tool?</summary>
+            <p>No. Tact is designed to sit next to whatever you already use, starting with CSV and PDF imports. The brand names above are examples of export sources, not partnerships.</p>
+          </details>
+          <details>
+            <summary>Is Tact a real company?</summary>
+            <p>No. Tact is a fictional product created as a portfolio demonstration for a website and landing-page project.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="waitlist" id="waitlist">
+      <div class="wrap waitlist-box">
+        <h2>Be first in line when the doors open.</h2>
+        <p>Leave an email and, on a live site, we’d write when a Studio seat is available. This demo only shows the confirmation message.</p>
+        <form class="wait-form" action="#" method="post">
+          <label class="sr-only" for="wait-email">Email</label>
+          <input id="wait-email" name="email" type="email" autocomplete="email" placeholder="Work email" required>
+          <button class="btn btn-primary" type="submit">Join the waitlist</button>
+        </form>
+        <p class="form-status" role="status" aria-live="polite" hidden></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Tact</strong> is a concept project built for a freelance portfolio. It is not a real product, does not process payments or email, and the invoices and clients shown are fictional.</p>
+      <p>© 2026 Tact (demo).</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
